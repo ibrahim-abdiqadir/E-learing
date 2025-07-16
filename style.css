@@ -1,0 +1,247 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.header {
+   background-color:#7131f0;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  color: white;
+  
+}
+
+ 
+.header span{
+  color: orangered;
+}
+
+.links ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  
+}
+
+.links a {
+  text-decoration: none;
+  color: white;
+}
+
+.hero {
+  background-color:#4608c2;
+  display: flex;
+  padding: 50px 80px;
+  color: white;
+ 
+  
+}
+
+.content p {
+  color:white;
+  margin-top: 20px;
+}
+
+.content h1 {
+  font-size: 3em;
+  margin-top: 50px;
+
+
+}
+
+.boton {
+  background-color:rgb(105, 105, 251);
+  color:white;
+  padding: 10px 20px;
+  border-radius: 4px;
+  font-weight: bold;
+  border: none;
+  margin-top: 20px;
+}
+
+.image img {
+   width: 600px;
+  height: 70vh;
+
+}
+/*  qeybta 2waad waa courseska */
+.title {
+  text-align: center;
+  margin-top: 10px;
+  
+}
+
+.courses {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+ 
+}
+
+.course {
+  
+ 
+  width: 380px;
+  
+  padding: 50px;
+  
+  text-align: center;
+}
+
+.course img {
+  width: 100%;
+}
+
+.course span{
+  color: red;
+}
+.course p{
+  color: gray;
+}
+
+button {
+  padding: 8px 15px;
+  background-color:blue;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.link{
+  color: #0077cc;
+  font-size: 14px;
+  margin-top: 10px;
+  text-decoration: underline;
+}
+/* Qeybta aboutka  */
+
+
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  gap: 40px;
+  
+}
+
+.image-box img {
+  width: 600px;
+  margin-top: 20px;
+  
+}
+
+.text-box h1 {
+  margin-bottom: 50px;
+}
+.text-box p {
+  color: gray;
+  
+  
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* qeybtaan waa contectiga */
+
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  background: whitesmoke;
+  padding: 40px;
+  border-radius: 8px;
+
+}
+
+.contact-us {
+  width: 48%;
+}
+.contact-us h2{
+  font-size: 40px;
+  color: blue;
+}
+
+
+.contact-us p {
+  
+  font-size: 40px;
+  
+}
+
+
+.contact-us span {
+  color: gray;
+  font-size: 20px;
+
+}
+  
+
+
+.contact-us i {
+  margin-right: 10px;
+  color: #007bff;
+  font-size: 18px;
+}
+.contact-form h2 {
+  color:blue;
+  margin-bottom: 20px;
+  font-size: 30px;
+}
+
+
+form button {
+  background-color: blue;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+
+  font-size: 16px;
+  border-radius: 5px;
+  
+}
+.contact-form input{
+  padding: 20px;
+  margin-bottom: 15px;
+  border: none;
+  width: 500px;
+
+}  
