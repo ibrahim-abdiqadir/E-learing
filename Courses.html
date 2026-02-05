@@ -1,70 +1,174 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All Courses - E Learning</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
+
 <body>
-  <div class="header">
-          <h1><span>E</span> Learning</h1>
+  <!-- Header -->
+  <header class="header">
+    <div class="container-box">
+      <div class="logo">
+        <h1><span>E</span> Learning</h1>
+      </div>
 
-       <div class="links">
-      <ul>
-        <li><a href="Home.html">Home</a></li>
-         <li><a href="Courses.html">Courses</a></li>
-        <li><a href="About.html">About us</a></li>
-         <li><a href="Contact.html">Contact</a></li>
+      <nav class="nav-links">
+        <a href="Home.html">Home</a>
+        <a href="Courses.html" style="color:var(--primary)">Courses</a>
+        <a href="About.html">About us</a>
+        <a href="Contact.html">Contact</a>
+      </nav>
 
-         <i class="fa-solid fa-magnifying-glass"></i>
-         <i class="fa-regular fa-user"></i>
-          
-      </ul>
+      <div class="nav-icons">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <i class="fa-regular fa-user"></i>
+      </div>
     </div>
-  </div>
+  </header>
 
+  <section class="section-padding courses-section">
+    <div class="container-box">
+      <div class="section-title">
+        <h2>Explore Our Courses</h2>
+        <p>Browse our extensive catalog and find the perfect course for you.</p>
+      </div>
 
+      <div class="courses courses-grid">
+        <!-- Card 1 -->
+        <div class="course-card course">
+          <div class="course-image">
+            <img src="pexels-buro-millennial-636760-1438081.jpg" alt="Web Developer">
+            <span class="course-tag">Popular</span>
+          </div>
+          <div class="course-content">
+            <div class="course-meta">
+              <span><i class="fa-regular fa-clock"></i> 25mins</span>
+              <span><i class="fa-solid fa-star" style="color:#fbbf24;"></i> 4.8</span>
+            </div>
+            <h3>Full Stack Web Development</h3>
+            <p style="color:#64748b; margin-bottom: 16px; font-size: 0.95rem;">Become a full-stack developer with
+              hands-on projects.</p>
+            <div class="course-footer">
+              <span class="price">$190</span>
+              <p style="display:none">Duration : 25mins</p>
+              <span style="display:none">$190</span>
+              <div>
+                <button class="btn btn-primary" style="padding: 10px 20px; font-size: 0.9rem;">Buy Now</button>
+              </div>
+            </div>
+            <p class="link view-link" style="margin-top: 12px; cursor: pointer; text-align: center;">View More Info</p>
+          </div>
+        </div>
 
+        <!-- Card 2 -->
+        <div class="course-card course">
+          <div class="course-image">
+            <img src="WhatsApp Image 2025-07-13 at 07.47.23_90e94e4e.jpg" alt="App Developer">
+          </div>
+          <div class="course-content">
+            <div class="course-meta">
+              <span><i class="fa-regular fa-clock"></i> 50mins</span>
+              <span><i class="fa-solid fa-star" style="color:#fbbf24;"></i> 4.7</span>
+            </div>
+            <h3>Mobile App Mastery</h3>
+            <p style="color:#64748b; margin-bottom: 16px; font-size: 0.95rem;">Create stunning mobile apps for iOS and
+              Android.</p>
+            <div class="course-footer">
+              <span class="price">$150</span>
+              <p style="display:none">Duration : 50mins</p>
+              <span style="display:none">$150</span>
+              <div>
+                <button class="btn btn-primary" style="padding: 10px 20px; font-size: 0.9rem;">Buy Now</button>
+              </div>
+            </div>
+            <p class="link view-link" style="margin-top: 12px; cursor: pointer; text-align: center;">View More Info</p>
+          </div>
+        </div>
 
-  <h1 class="title">Popular Courses</h1>
-  <div class="courses">
-    <!-- Card 1 -->
-    <div class="course">
-    
-      <img src="pexels-buro-millennial-636760-1438081.jpg" alt="Unconscious Bias">
-      <h2>Web Developer</h2>
-      <p>Duration : 25mins</p>
-      <p ><span>$190</span></p>
-      
-      
-      <button>Buy Now</button>
-      <p class="link">View More Info</p>
+        <!-- Card 3 -->
+        <div class="course-card course">
+          <div class="course-image">
+            <img src="pexels-julia-m-cameron-4145354.jpg" alt="Computer Application">
+          </div>
+          <div class="course-content">
+            <div class="course-meta">
+              <span><i class="fa-regular fa-clock"></i> 1h 12m</span>
+              <span><i class="fa-solid fa-star" style="color:#fbbf24;"></i> 4.9</span>
+            </div>
+            <h3>Data Science Essentials</h3>
+            <p style="color:#64748b; margin-bottom: 16px; font-size: 0.95rem;">Master data analysis and visualization
+              techniques.</p>
+            <div class="course-footer">
+              <span class="price">$100</span>
+              <p style="display:none">Duration : 1hour 12mins</p>
+              <span style="display:none">$100</span>
+              <div>
+                <button class="btn btn-primary" style="padding: 10px 20px; font-size: 0.9rem;">Buy Now</button>
+              </div>
+            </div>
+            <p class="link view-link" style="margin-top: 12px; cursor: pointer; text-align: center;">View More Info</p>
+          </div>
+        </div>
+
+      </div>
     </div>
+  </section>
 
-    <!-- Card 2 -->
-    <div class="course">
-      
-      <img src="WhatsApp Image 2025-07-13 at 07.47.23_90e94e4e.jpg" alt="Communication">
-      <h2>App Developer</h2>
-      <p>Duration : 50mins</p>
-      <p ><span>$150</span></p>
-      <button>Buy Now</button>
-      <p class="link">View More Info</p>
-    </div>
+  <footer class="footer">
+    <div class="container-box">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <h2>E Learning</h2>
+          <p>Empowering learners worldwide with accessible, high-quality education. Join our community today.</p>
+          <div class="social-links">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
 
-    <!-- Card 3 -->
-    <div class="course">
-      
-      <img src="pexels-julia-m-cameron-4145354.jpg" alt="Critical Thinking">
-      <h2>Computer Application</h2>
-      <p>Duration : 1hour 12mins</p>
-      <p><span>$100</span></p>
-      
-      
-      <button>Buy Now</button>
-      <p class="link">View More Info</p>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="Home.html">Home</a></li>
+            <li><a href="Courses.html">Courses</a></li>
+            <li><a href="About.html">About Us</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Info</h4>
+          <ul>
+            <li><a href="#">Mogadishu, Somalia</a></li>
+            <li><a href="#">+252 612015013</a></li>
+            <li><a href="#">info@elearning.com</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col"> <!-- Added extra col to match Home -->
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Help Center</a></li>
+          </ul>
+        </div>
+
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 E Learning. All rights reserved.</p>
+      </div>
     </div>
-  </div>
+  </footer>
+  <script src="script.js"></script>
 </body>
+
 </html>

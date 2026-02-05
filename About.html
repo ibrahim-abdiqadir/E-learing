@@ -1,43 +1,118 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
-  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us - E Learning</title>
   <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
+
 <body>
- <div class="header">
+  <!-- Header -->
+  <header class="header">
+    <div class="container-box">
+      <div class="logo">
         <h1><span>E</span> Learning</h1>
-       <div class="links">
-      <ul>
-        <li><a href="Home.html">Home</a></li>
-         <li><a href="Courses.html">Courses</a></li>
-        <li><a href="About.html">About us</a></li>
-         <li><a href="Contact.html">Contact</a></li>
+      </div>
 
-         <i class="fa-solid fa-magnifying-glass"></i>
-         <i class="fa-regular fa-user"></i>
-          
-      </ul>
-    </div>
-  </div>
- 
+      <nav class="nav-links">
+        <a href="Home.html">Home</a>
+        <a href="Courses.html">Courses</a>
+        <a href="About.html" style="color:var(--primary)">About us</a>
+        <a href="Contact.html">Contact</a>
+      </nav>
 
-  <div class="container">
-    
-    <div class="image-box">
-      <img src="pexels-max-fischer-5212348.jpg" alt="Grow Better Office">
+      <div class="nav-icons">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <i class="fa-regular fa-user"></i>
+      </div>
     </div>
-  
-    <div class="text-box">
-        
-      <h1>About Us</h1>
-      <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Perferendis ipsum voluptate doloribus quis quae facere, vel quasi necessitatibus reprehenderit eum, aspernatur sint modi dicta rerum veniam? Ad commodi aliquid vero?
-      Lorem ipsum dolor sit, amet consectetur adipisicing elit. Repudiandae, eos accusamus vero unde quaerat quam, sed magni blanditiis beatae necessitatibus aspernatur quos cumque illo autem! Consequatur eaque qui omnis ea.</p>
+  </header>
+
+  <section class="hero-content container-box" style="padding: 80px 24px;">
+    <div class="hero-image" style="flex: 1;">
+      <img src="pexels-max-fischer-5212348.jpg" alt="About E-Learning"
+        style="border-radius: 20px; box-shadow: var(--shadow-lg);">
     </div>
-  </div>
+
+    <div class="hero-text" style="flex: 1;">
+      <h1 style="font-size: 3.5rem; margin-bottom: 24px;">Who We Are</h1>
+      <div style="width: 60px; height: 6px; background: var(--secondary); border-radius: 3px; margin-bottom: 30px;">
+      </div>
+      <p style="margin-bottom: 20px;">
+        We are dedicated to transforming education through accessible, high-quality online learning. Our mission is to
+        empower individuals worldwide to achieve their career goals and personal growth.
+      </p>
+      <p style="margin-bottom: 30px;">
+        Founded in 2026, we have grown into a global community of learners and experts. We believe that education should
+        be flexible, affordable, and engaging. Whether you are looking to start a new career or upgrade your skills, we
+        are here to support your journey.
+      </p>
+
+      <div class="features-grid" style="grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 30px;">
+        <div style="background: white; padding: 20px; border-radius: 12px; box-shadow: var(--shadow-sm);">
+          <h3 style="color: var(--primary); font-size: 2rem; margin-bottom: 5px;">5+</h3>
+          <p>Years Experience</p>
+        </div>
+        <div style="background: white; padding: 20px; border-radius: 12px; box-shadow: var(--shadow-sm);">
+          <h3 style="color: var(--primary); font-size: 2rem; margin-bottom: 5px;">20+</h3>
+          <p>Global Partners</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container-box">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <h2>E Learning</h2>
+          <p>Empowering learners worldwide with accessible, high-quality education. Join our community today.</p>
+          <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="Home.html">Home</a></li>
+            <li><a href="Courses.html">Courses</a></li>
+            <li><a href="About.html">About Us</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Info</h4>
+          <ul>
+            <li><a href="#">Mogadishu, Somalia</a></li>
+            <li><a href="#">+252 612015013</a></li>
+            <li><a href="#">info@elearning.com</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Help Center</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 E Learning. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
 
 </body>
+
 </html>
